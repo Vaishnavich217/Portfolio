@@ -1,4 +1,4 @@
-# Kunika Premi - Portfolio Website
+# Vaishnavi Choudhary - Portfolio Website
 
 A modern, responsive portfolio website showcasing graphic design and frontend development skills. This website is a complete recreation of the original design with enhanced functionality and animations.
 
@@ -96,10 +96,11 @@ Feel free to fork this project and submit pull requests for any improvements.
 
 ## 📞 Contact
 
-**Kunika Premi**
-- Email: kunikapremi11@gmail.com
+**Vaishnavi chodhary**
+- Email: chvaishnavi425@gmail.com
 - Location: Ghaziabad, India
 
 ---
 
 Built with ❤️ using HTML, CSS, and JavaScript
+
